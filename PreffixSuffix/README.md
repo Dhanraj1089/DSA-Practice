@@ -1,9 +1,5 @@
 # Prefix & Suffix Techniques in C++ — DSA Cheat Sheet
 
-Precompute once, answer queries in O(1). This sheet covers the recurrences, identity elements, range-query limits, overflow pitfalls, core interview patterns, and a practice roadmap.
-
-> **Compile with:** `g++ -std=c++17 -Wall file.cpp` (`std::gcd` / `std::lcm` need C++17).
-> All snippets below were compiled and tested.
 
 ---
 
